@@ -1,0 +1,12 @@
+{
+  "name": "backend-node",
+  "version": "1.0.1",
+  "description": "Mi primer proyecto en node",
+  "license": "ISC",
+  "author": "Jaime Flores Mamani",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
